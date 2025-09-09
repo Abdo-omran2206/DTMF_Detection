@@ -30,6 +30,21 @@ pip install -r requirements.txt
 python main.py
 ```
 
+### Command-line (argparse)
+```bash
+# Generate tones to WAV
+python main.py generate 123# tones.wav
+
+# Decode from WAV
+python main.py decode output/tones.wav
+
+# Live microphone detection
+python main.py live
+
+# Show help
+python main.py -h
+```
+
 ### 1) Generate tones to WAV
 - Choose option `1`
 - Enter digits, e.g. `123#*0`
@@ -54,7 +69,7 @@ python main.py
 ```
 lib/
   dtmf.py        # generation and detection logic
-main.py          # CLI menu
+main.py          # CLI (menu + argparse)
 output/          # generated WAV files
 logo.svg         # project logo
 requirements.txt # Python dependencies
