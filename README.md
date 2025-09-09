@@ -69,11 +69,10 @@ python main.py -h
 ```
 lib/
   dtmf.py        # generation and detection logic
-main.py          # CLI (menu + argparse)
+main.py          # CLI (menu + argparse)        
 output/          # generated WAV files
 logo.svg         # project logo
 requirements.txt # Python dependencies
 ```
 
-## License
-MIT
+## Lic
