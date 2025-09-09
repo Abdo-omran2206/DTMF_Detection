@@ -74,5 +74,3 @@ output/          # generated WAV files
 logo.svg         # project logo
 requirements.txt # Python dependencies
 ```
-
-## Lic
