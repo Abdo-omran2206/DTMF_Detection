@@ -1,0 +1,4 @@
+numpy>=1.21
+sounddevice>=0.4
+colorama>=0.4
+
